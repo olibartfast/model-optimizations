@@ -25,12 +25,19 @@ from __future__ import annotations
 import argparse
 import copy
 import json
+import os
 import sys
 from dataclasses import asdict, dataclass
 from pathlib import Path
 from typing import Any
 
 import torch
+
+# When this file is reached through the repository-root compatibility symlink,
+# Python may resolve sys.path[0] to the case directory. Put the invocation path
+# first so the sibling import keeps the same project root as this entry point.
+if __name__ == "__main__":
+    sys.path.insert(0, str(Path(os.path.abspath(__file__)).parent))
 
 from nvidia_modelopt_yolo_qat import (
     DEFAULT_DATA_YAML,

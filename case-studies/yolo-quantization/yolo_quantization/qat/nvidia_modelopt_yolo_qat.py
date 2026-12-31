@@ -46,6 +46,7 @@ import argparse
 import copy
 import json
 import math
+import os
 import random
 import sys
 import time
@@ -58,7 +59,7 @@ import numpy as np
 import torch
 
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
+PROJECT_ROOT = Path(os.path.abspath(__file__)).parent.parent.parent
 COCO_YAML = PROJECT_ROOT / "configs" / "coco.yaml"
 DEFAULT_DATA_YAML = COCO_YAML
 COCO_ROOT = PROJECT_ROOT / "datasets" / "coco"

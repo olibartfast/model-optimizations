@@ -1,5 +1,3 @@
-# CLAUDE.md
+# Agent instructions
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
-
-See [AGENTS.md](AGENTS.md) — the canonical agent guide for this repo.
+See [AGENTS.md](AGENTS.md) for the shared repository workflow. Read the selected case study's README and local instructions before working in it.

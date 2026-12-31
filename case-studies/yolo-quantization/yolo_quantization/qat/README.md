@@ -10,6 +10,12 @@ Procedure adapted from [NVIDIA-AI-IOT/yolo_deepstream/yolov7_qat](https://github
 Target model: `yolo26s` (Ultralytics YOLO26, released 2026-01-14).
 Hardware: NVIDIA GeForce RTX 3060 Laptop GPU.
 
+Run commands from `case-studies/yolo-quantization` with its configured Python
+environment activated. These measurements and run notes are historical. This
+reorganization did not rerun them, and the original generated checkpoints,
+`summary.json` files and TensorRT benchmark artifacts are unavailable in this
+checkout.
+
 ---
 
 ## Current Baseline
@@ -40,7 +46,7 @@ After the fixed ModelOpt checkpoint/export path, `yolo11s` was rerun with the fu
 Training command:
 
 ```bash
-./quantization_venv/bin/python yolo_quantization/qat/nvidia_modelopt_yolo_qat.py \
+python yolo_quantization/qat/nvidia_modelopt_yolo_qat.py \
   --models yolo11s \
   --qat-recipe yolo11-distill \
   --calib-size 1024 \

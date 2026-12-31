@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "format": "JSON is valid YAML; evidence paths are repository-relative.",
+  "models": [
+    {
+      "id": "yolo-quantization",
+      "path": "case-studies/yolo-quantization",
+      "task": "INT8 PTQ and QAT for Ultralytics YOLO object detection",
+      "contract": {
+        "status": "documented",
+        "evidence": ["case-studies/yolo-quantization/README.md"]
+      },
+      "correctness": {
+        "status": "historical-recorded",
+        "evidence": ["case-studies/yolo-quantization/yolo_quantization/qat/README.md"],
+        "notes": "COCO val2017 mAP is recorded for the listed PyTorch, ONNX and QAT artifacts. Results are historical and scoped to the logged runs."
+      },
+      "export": {
+        "status": "historical-recorded",
+        "evidence": ["case-studies/yolo-quantization/yolo_quantization/qat/README.md"],
+        "notes": "Q/DQ node and convolution coverage is recorded for the logged exports."
+      },
+      "performance": {
+        "status": "historical-recorded",
+        "evidence": ["case-studies/yolo-quantization/yolo_quantization/qat/README.md"],
+        "notes": "TensorRT batch-1 latency and throughput are recorded for yolo11s and yolo26s on an RTX 3060 Laptop GPU."
+      },
+      "integration": {
+        "status": "not-assessed",
+        "evidence": []
+      }
+    },
+    {
+      "id": "rfdetr-quantization",
+      "path": "case-studies/rfdetr-quantization",
+      "task": "INT8 quantization and inference evaluation for RF-DETR object detection",
+      "contract": {
+        "status": "documented",
+        "evidence": ["case-studies/rfdetr-quantization/README.md"]
+      },
+      "correctness": {
+        "status": "static-recorded-dynamic-pending",
+        "evidence": ["case-studies/rfdetr-quantization/rfdetr_quantization/WIP.md"],
+        "notes": "Static broad INT8 and selected-policy accuracy results are recorded. PyTorch AO accuracy and accuracy for the dynamic-batch engine remain pending."
+      },
+      "export": {
+        "status": "historical-recorded",
+        "evidence": ["case-studies/rfdetr-quantization/rfdetr_quantization/WIP.md"],
+        "notes": "ModelOpt Q/DQ export is recorded for historical artifacts. PyTorch AO export has not been validated for TensorRT."
+      },
+      "performance": {
+        "status": "historical-recorded",
+        "evidence": ["case-studies/rfdetr-quantization/rfdetr_quantization/WIP.md"],
+        "notes": "Static batch-1 and dynamic-profile latency measurements are historical records. Dynamic-profile accuracy remains pending."
+      },
+      "integration": {
+        "status": "not-assessed",
+        "evidence": []
+      }
+    }
+  ]
+}

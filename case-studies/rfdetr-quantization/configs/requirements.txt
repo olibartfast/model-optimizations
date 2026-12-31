@@ -1,0 +1,15 @@
+# Install a PyTorch build that matches the host and CUDA runtime separately.
+numpy
+opencv-python-headless
+pycocotools
+faster-coco-eval
+onnx
+onnxruntime-gpu
+onnxslim
+onnxscript
+onnxconverter-common
+onnx-graphsurgeon
+huggingface_hub
+pulp
+rfdetr==1.14.1
+transformers==5.27.1

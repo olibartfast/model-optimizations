@@ -33,6 +33,7 @@ from __future__ import annotations
 import argparse
 import json
 import random
+import os
 import sys
 import time
 from dataclasses import dataclass, field, asdict
@@ -50,7 +51,7 @@ import torch
 # Paths and defaults
 # ---------------------------------------------------------------------------
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
+PROJECT_ROOT = Path(os.path.abspath(__file__)).parent.parent.parent
 COCO_YAML = PROJECT_ROOT / "configs" / "coco.yaml"
 DEFAULT_DATA_YAML = COCO_YAML
 COCO_ROOT = PROJECT_ROOT / "datasets" / "coco"

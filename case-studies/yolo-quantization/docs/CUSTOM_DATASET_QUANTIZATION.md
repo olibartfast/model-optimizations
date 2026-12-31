@@ -3,8 +3,8 @@
 This guide shows how to run the canonical YOLO quantization pipelines on a
 non-COCO Ultralytics detection dataset.
 
-Run commands from the repository root after creating the repo-local Python
-environment.
+Run commands from `case-studies/yolo-quantization` after creating the
+case-local Python environment.
 
 ## Python Environment
 
