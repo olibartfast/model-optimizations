@@ -11,9 +11,14 @@ This repository records practical optimization work for vision models. Each case
 
 Each case study has its own implementation, commands, results, and validation guidance. Start with its README and local instructions. The [registry](registry.yaml) tracks evidence status for each task. [Contributing](CONTRIBUTING.md) explains how to add a case study.
 
-Shared catalog and evidence checks run with:
+## Specifications
+
+Specs are adopted incrementally around the hot boundaries in the [brownfield inventory](specs/inventory.md), not as whole-system documentation. Start with [specs/README.md](specs/README.md) for tiers and workflow, then the [mission](specs/mission.md), [tech stack](specs/tech-stack.md), [roadmap](specs/roadmap.md), and active feature packets.
+
+Shared catalog, specification, and evidence checks run with:
 
 ```bash
 python3 scripts/check_registry.py
+python3 scripts/check_specs.py
 python3 -m unittest discover -s tests -v
 ```
