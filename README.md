@@ -22,3 +22,7 @@ python3 scripts/check_registry.py
 python3 scripts/check_specs.py
 python3 -m unittest discover -s tests -v
 ```
+
+## License
+
+This repository is licensed under the [MIT License](LICENSE).
