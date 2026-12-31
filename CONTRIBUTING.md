@@ -8,7 +8,7 @@ Keep downloaded checkpoints, datasets, generated engines, and transient run outp
 
 ## Incremental brownfield specifications
 
-This repository adopts specs incrementally around hot boundaries identified in [specs/inventory.md](specs/inventory.md). Do not write a full-system spec for untouched code. Read [specs/README.md](specs/README.md) for the tiers and workflow:
+This repository adopts specs incrementally around hot boundaries identified in [specs/inventory.md](specs/inventory.md). Do not write a full-system spec for untouched code. Read [specs/README.md](specs/README.md) for the tiers and workflow and [specs/skill-stack.md](specs/skill-stack.md) for skill activation/skips:
 
 - **Lightweight:** small, low-risk contained change; short spec note in the change with intent, do-not-break list, and validation.
 - **Standard:** multi-file/shared-workflow change or handoff; dated packet under `specs/YYYY-MM-DD-<name>/` with `requirements.md`, `plan.md`, `validation.md`.
@@ -16,7 +16,7 @@ This repository adopts specs incrementally around hot boundaries identified in [
 
 Label reconstructed claims `[Evidence]`, `[Inference]`, or `[Assumption]` and cite their source. Define validation before implementation, trace requirements to checks, and record exact commands/results/dates. Update packet, inventory, roadmap, and docs in the same change. Trivial typo/mechanical fixes need no packet.
 
-Select methodology proportionally: TDD/characterization tests before refactoring deterministic/legacy code; Demonstration-Driven reference checks when a golden/reference output is clearer; BDD for shared domain behavior; ADD/ATDD when acceptance is disputed; Eval/benchmark evidence with explicit scope for statistical model claims; do not use exact-match assertions for statistical output or heavyweight SDD for untouched code.
+Activate skills and conditional add-ons only when their triggers in [specs/skill-stack.md](specs/skill-stack.md) are active; selectors are advisory and never install or launch anything themselves. Record the verification methodology and its validation checks in the active packet. Keep ceremony proportional to the change.
 
 ## AI-assisted contributions
 

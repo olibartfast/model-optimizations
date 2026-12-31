@@ -13,7 +13,7 @@ Each case study has its own implementation, commands, results, and validation gu
 
 ## Specifications
 
-Specs are adopted incrementally around the hot boundaries in the [brownfield inventory](specs/inventory.md), not as whole-system documentation. Start with [specs/README.md](specs/README.md) for tiers and workflow, then the [mission](specs/mission.md), [tech stack](specs/tech-stack.md), [roadmap](specs/roadmap.md), and active feature packets.
+Specs are adopted incrementally around the hot boundaries in the [brownfield inventory](specs/inventory.md), not as whole-system documentation. Start with [specs/README.md](specs/README.md) for tiers and workflow, the [project skill stack](specs/skill-stack.md) for selected skills and explicit skips, then the [mission](specs/mission.md), [tech stack](specs/tech-stack.md), [roadmap](specs/roadmap.md), and active feature packets.
 
 Shared catalog, specification, and evidence checks run with:
 
